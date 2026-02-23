@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OctoNow Support</title>
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --card: #ffffff;
+      --text: #1b1f2a;
+      --muted: #5b6475;
+      --accent: #0b6cff;
+      --faq-bg: #fff9db;
+      --faq-border: #f2cf55;
+      --border: #e5e8ef;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+      margin-bottom: 16px;
+    }
+
+    h1, h2, h3 { margin: 0 0 10px; }
+    p { margin: 0 0 10px; color: var(--muted); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .faq {
+      background: var(--faq-bg);
+      border: 2px solid var(--faq-border);
+    }
+
+    .q {
+      color: var(--text);
+      margin-top: 12px;
+      margin-bottom: 4px;
+      font-weight: 600;
+    }
+
+    .footer {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>OctoNow Support</h1>
+      <p>Need help with setup, live power data, or Agile pricing? You are in the right place.</p>
+      <p><strong>App:</strong> OctoNow for macOS</p>
+    </section>
+
+    <section class="card faq">
+      <h2>Highlighted FAQ</h2>
+
+      <p class="q">How do I start seeing live power consumption?</p>
+      <p>Open Settings, enter your API key and Octopus account number, then click <strong>Find Mini</strong> and <strong>Save</strong>.</p>
+
+      <p class="q">Why is live power unavailable?</p>
+      <p>Usually this means API key/account details are missing or no Mini device is linked to your account.</p>
+
+      <p class="q">Do you store my API key securely?</p>
+      <p>The app stores your configuration locally on your Mac for convenience. Remove it anytime in Settings.</p>
+
+      <p class="q">Will data remain after reinstall?</p>
+      <p>Local app settings may be cleared after uninstall/reinstall.</p>
+    </section>
+
+    <section class="card">
+      <h2>Technical Support</h2>
+      <p>For bug reports and setup help, contact support and include your app version, macOS version, and a short issue summary.</p>
+      <p><strong>Email:</strong> <a href="mailto:support@qdesigners.com">support@qdesigners.com</a></p>
+      <p><strong>Response time:</strong> 1-2 business days</p>
+    </section>
+
+    <section class="card">
+      <h2>Troubleshooting Checklist</h2>
+      <p>1. Confirm API key is valid.</p>
+      <p>2. Confirm account number format: <code>A-XXXXXXXX</code>.</p>
+      <p>3. Click <strong>Find Mini</strong> to discover device ID.</p>
+      <p>4. Restart OctoNow after saving settings.</p>
+    </section>
+
+    <p class="footer">© 2026 Q Designers. All rights reserved.</p>
+  </main>
+</body>
+</html>
